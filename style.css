@@ -1,0 +1,491 @@
+ <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background: #1d0101;
+      color: #fbf9f9;
+      place-items: center;
+    }
+
+    /* -------------------- TOPO COM NOME -------------------- */
+    header {
+      text-align: center;
+      padding: 20px;
+      font-size: 2em;
+      font-weight: bold;
+      letter-spacing: 5px;
+      border-bottom: 2px solid rgb(218, 51, 51);
+    }
+    #conteudo{
+      object-position: center;
+	    width: 90%;
+      background-color: #5a0606ea;
+	    box-shadow: 5px 5px 10px rgb(235, 27, 65);
+	    margin-bottom: 50px;
+      margin: 40px auto;
+      max-width: 900px;
+      padding:20px;
+      height: auto;
+      position:relative;
+      left: auto;
+      
+    }
+    /* Wrapper que junta texto e avatar */
+    .sobre-wrapper {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 30px;
+      text-align: center; /*  mantém o texto centralizado */
+    }
+
+    /* Texto ocupa o centro */
+    .sobre-texto {
+      flex: 2;
+      max-width: 600px; /* controla largura do bloco de texto */
+     margin: 0 auto;
+    }
+
+    /* Avatar ocupa o espaço lateral */
+    .sobre-avatar img {
+      max-width: 220px;
+      height: auto;
+      display: block;
+    }
+    #rodape {
+    background: #900f1c;
+    color: #fff;
+    text-align: center;   /* centraliza o conteúdo */
+    padding: 20px 10px;
+  }
+
+  #rodape p {
+    margin-bottom: 10px;
+  }
+
+  .rodape-icones {
+    display: flex;
+    justify-content: center; /* centraliza horizontal */
+    gap: 20px;               /* espaço entre ícones */
+  }
+
+  .rodape-icones img {
+    width: 35px;  /* ajuste do tamanho dos ícones */
+    height: auto;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+  }
+
+  .rodape-icones img:hover {
+    transform: scale(1.2); /* efeito ao passar o mouse */
+  }
+
+    
+   p2 { 
+    font-family: Arial, Helvetica, sans-serif; font-size: 18px; color:#fff; 
+    } 
+    
+   p3 { 
+      font-family: Arial, Helvetica, sans-serif; font-size: 19px; color:#fff;
+     }
+    .link-com-icone {
+      display: flex;
+      align-items: center;
+      text-decoration: none; /* Opcional: para remover a sublinhado padrão do link */
+       color: #f5f3f3; /* Opcional: para definir a cor do texto */
+    }
+
+    .icone-instagram {
+      width: 20px; /* Defina o tamanho do ícone */
+      height: 20px;
+      margin-right: 8px; /* Adiciona espaço entre o ícone e o texto */
+    }
+     .icone-tiktok {
+      width: 20px; /* Defina o tamanho do ícone */
+      height: 20px;
+      margin-right: 8px; /* Adiciona espaço entre o ícone e o texto */
+    }
+       .icone-linkedin {
+      width: 20px; /* Defina o tamanho do ícone */
+      height: 20px;
+      margin-right: 8px; /* Adiciona espaço entre o ícone e o texto */
+    }
+    .icone-email {
+      width: 20px; /* Defina o tamanho do ícone */
+      height: 20px;
+      margin-right: 2px; /* Adiciona espaço entre o ícone e o texto */
+    }
+    .icone-zap {
+      width: 30px; /* Defina o tamanho do ícone */
+      height: 20px;
+      margin-right: 1.5px; /* Adiciona espaço entre o ícone e o texto */
+    }
+   
+    p{
+	    width: 100%;
+      max-width: 100%;
+      padding: 20px;
+      text-align: absolute;
+      font-size: 18px;
+  }
+
+    
+
+    h1{
+	    color: #f82f4a;
+	    font-size: 1.2em;
+	    text-align: center;
+	    margin-top: 40px;
+    }
+    .centralizar{
+    	text-align: center;
+    }
+    /* -------------------- SEÇÃO DE ÍCONES E IMAGEM TOPO -------------------- */
+    .top-container {
+      position: relative;
+      text-align: center;
+    }
+    .top-info{
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      position: absolute;
+      top: 10px;
+      width: 100%;
+      z-index: 2;
+    }
+    @media /*mobile*/(max-width: 768px){
+    .top-info {
+      flex-direction: column;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      position: absolute;
+      top: 5px;
+      width: 100%;
+      z-index: 2;
+    }
+    .contato-info{
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 19px;
+      color:#FFF
+    }
+    nav a{
+      display: block;
+      padding: 15px;
+      text-align: center;
+    }
+    .projects {
+    flex-direction: column;
+    align-items: center;
+    }
+
+     .project1, .project2, .project3, .project4 {
+    width: 90%;
+    height: auto;
+    min-width: unset;
+     }
+
+    #conteudo {
+    width: 45%;
+    left: 0;
+    }
+    #conteudo p {
+    font-size: 14px;
+    padding: 7px;
+  }
+
+    #conteudo h1 {
+      font-size: 1em;
+      margin-top: 20px;
+    }
+   .sobre-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sobre-texto {
+    max-width: 100%;
+  }
+
+  .sobre-avatar img {
+    max-width: 180px;
+    margin-top: 20px;
+  }
+} 
+    
+  }
+
+    .icon-block {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .icon-block::before {
+      content: attr(data-info);
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: rgba(0, 0, 0, 0.8);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      white-space: nowrap;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+
+    .icon-block:hover::before {
+      opacity: 1;
+    }
+
+    .top-image {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      filter: grayscale(30%);
+    }
+    nav{
+	    background: #361a1a;
+    }
+
+    nav a{
+	    display: inline-block;
+	    color: #300b07;
+	    background: #6c0404ea;
+	    text-decoration: none;
+	    font-weight: bold;
+	    padding: 10px;
+	    margin: 0;
+	    flex: 1;
+    }
+
+    nav a:hover{
+	    color: #FFF;
+	    background: #794444;
+    }
+
+    /* -------------------- SEÇÃO DAS 4 IMAGENS -------------------- */
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 40px 0;
+      gap: 10px;
+    }
+
+    .project1 {
+      position: relative;
+      width: 20%;
+      min-width: 200px;
+      height: 300px;
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      text-align: center;
+      color: white;
+      font-size: 1.2em;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .project1::before {
+      content: "formaçao academica";
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      color: white;
+      transition: top 0.3s ease;
+    }
+
+    .project1::after {
+      content: "fundamental- Colegio adventista do coqueiro.; Ensino Medio-colegio sesi maguari 1-2 ano, colegio adventista da cidade nova 3 ano.; Cursos em video- html5,Css,Java,php,ingles,espanhol.; Cursos de lingua estrangeira- ingles basico(escola de ingles aslan) ";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90%;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+      transition: top 0.4s ease;
+      z-index: 1;
+    }
+
+    .project1:hover::after {
+      top: 100px;
+    }
+     .project2 {
+      position: relative;
+      width: 22%;
+      min-width: 200px;
+      height: 300px;
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      text-align: center;
+      color: white;
+      font-size: 1.2em;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .project2::before {
+      content: "Projetos";
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      color: white;
+      transition: top 0.3s ease;
+    }
+
+    .project2::after {
+      content: "projetos:sites para portifolios como site de curriculo,site figurativo para startup,site figurativo de agencia de modelos, todos feitos em solicitaçao pela faculdade.";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90%;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+      transition: top 0.4s ease;
+      z-index: 1;
+    }
+
+    .project2:hover::after {
+      top: 100px;
+    }
+     .project3 {
+      position: relative;
+      width: 22%;
+      min-width: 200px;
+      height: 300px;
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      text-align: center;
+      color: white;
+      font-size: 1.2em;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .project3::before {
+      content: "Experiencia";
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      color: white;
+      transition: top 0.3s ease;
+    }
+
+    .project3::after {
+      content: "Como experiencia: projetos administrados em aula como simulaçao para o mercado de trabalho,tutorias com professores como projeto ltd para desenvolvimento web.";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90%;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+      transition: top 0.4s ease;
+      z-index: 1;
+    }
+
+    .project3:hover::after {
+      top: 100px;
+    }
+     .project4 {
+      position: relative;
+      width: 22%;
+      min-width: 200px;
+      height: 300px;
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      text-align: center;
+      color: white;
+      font-size: 1.2em;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .project4::before {
+      content: "Conhecimento Estrageiro ";
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      color: white;
+      transition: top 0.3s ease;
+    }
+
+    .project4::after {
+      content: "Tendo ingles intermediario e espanhol basico,tive a oportunidade de pratica-los em uma viagem para concurso de miss, experiencia maravilhosa com possibilidade de dialogar com candidatas do pais todo e internacionais. ";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90%;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+      transition: top 0.4s ease;
+      z-index: 1;
+    }
+
+    .project4:hover::after {
+      top: 100px;
+    }
+
+    /* -------------------- RODAPÉ -------------------- */
+   footer {
+    background-color: #900f1c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    }
+   footer p {
+      margin: 5px 0;
+    }
+
+    
+   
+  </style>
